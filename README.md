@@ -91,6 +91,7 @@ python3 -m venv --upgrade-deps .venv
 | **Déploiement IA Mistral 3 (Debian 12/13/14)**   | Déploiement en local        | Avancé           | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Ouvrir le dossier" />](Installation_Mistral_3_local_Debian_13.md) |
 | **L'IA et Calcul Quantique** | L'IA et Calcul Quantique        | Avancé           | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Ouvrir le dossier" />](https://github.com/0xCyberLiTech/IA/blob/main/IA_calcul_quantique.md) |
 | **Architecture IA Souveraine (LLM + RAG + Audio)** | Déploiement On-Premise : LLM Local, RAG Vectoriel Qdrant & Pipeline Vocal sur Debian 12, 13 & 14 | Avancé | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Ouvrir le dossier" />](IA-ASSISTANT-VOCAL-RAG-LOCAL-DEBIAN-13-14.md) |
+| **IA** | Basalt v0.11.0 NVFP4 & Qwen 4 35B MoE sur RTX 5080 (Labo 0xCyberLiTech) | Avancé | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Ouvrir le dossier" />](Basalt-v0.11-Qwen4-NVFP4-Blackwell-Labo.md) |
 
 </div>
 
