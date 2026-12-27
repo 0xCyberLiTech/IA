@@ -62,18 +62,18 @@ python3 -m venv --upgrade-deps .venv
 
 # <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/icons/wire-shield.svg" width="20" height="20" align="absmiddle" alt="" /> Basalt v0.11.0 NVFP4 & Qwen 4 35B MoE sur RTX 5080 (Labo 0xCyberLiTech)
 
-## <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/icons/wire-plan.svg" width="18" height="18" align="absmiddle" alt="" /> 01 // Synthese Vague 9 : Bascule Production Blackwell & Contribution Officielle
+## <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/icons/wire-plan.svg" width="18" height="18" align="absmiddle" alt="" /> 01 // Synthèse Vague 9 : Bascule Production Blackwell & Contribution Officielle
 <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/glow-section-cyan.svg" width="100%" alt="" />
 
 Ce dossier technique reprend les mesures reproductibles de la **Vague 9** publiée sur [0xcyberlitech.com — Labo Qwen 4 MoE & Basalt v0.11.0](https://0xcyberlitech.com/labo-qwen4-moe.html#labo-v9-basalt).
 Notre banc de production local sur **NVIDIA RTX 5080 (16 Go GDDR7, 360 W, PCIe 5.0 x16)**, **AMD Ryzen 9 9950X3D (16 cœurs)** et **64 Go DDR5 (65,0 Go/s)** utilise le moteur open-source **[Basalt v0.11.0 (jesdga95/basalt)](https://github.com/jesdga95/basalt)** avec le pack officiel `Qwen4-35B-A3B-NVFP4.basalt`.
 
 Notre soumission communautaire officielle signée **0xCyberLiTech** a été validée et fusionnée dans le dépôt amont :
-- **Pull Request officielle fusionnee :** [jesdga95/basalt#4991](https://github.com/jesdga95/basalt/pull/4991)
+- **Pull Request officielle fusionnée :** [jesdga95/basalt#4991](https://github.com/jesdga95/basalt/pull/4991)
 - **Tableau communautaire officiel :** [basaltllm.com/community](https://basaltllm.com/community/)
 - **Dossier complet & captures HD sur la vitrine :** [0xcyberlitech.com/labo-qwen4-moe.html#labo-v9-basalt](https://0xcyberlitech.com/labo-qwen4-moe.html#labo-v9-basalt)
 
-## <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/icons/wire-plan.svg" width="18" height="18" align="absmiddle" alt="" /> 02 // Resultats Officiels basalt-bench community-1 (Build 14a54d7236)
+## <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/icons/wire-plan.svg" width="18" height="18" align="absmiddle" alt="" /> 02 // Résultats Officiels basalt-bench community-1 (Build 14a54d7236)
 <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/glow-section-cyan.svg" width="100%" alt="" />
 
 | Métrique Officielle (froid) | Score Mesuré | Détail Matériel & Protocole |
@@ -85,7 +85,7 @@ Notre soumission communautaire officielle signée **0xCyberLiTech** a été vali
 | Décodage Structuré / JSON | 823,3 tok/s | Acceptation MTP 94,1 % · draft len 6,9 |
 | Décodage Prose | 292,6 tok/s | Acceptation MTP 50,4 % · draft len 2,2 |
 
-## <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/icons/wire-plan.svg" width="18" height="18" align="absmiddle" alt="" /> 03 // Comparatif Progression Labo (Vague 1 a Vague 9)
+## <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/icons/wire-plan.svg" width="18" height="18" align="absmiddle" alt="" /> 03 // Comparatif Progression Labo (Vague 1 à Vague 9)
 <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/glow-section-cyan.svg" width="100%" alt="" />
 
 | Palier Labo | Moteur & Quantification | Débit Mesuré | Marge VRAM Libre |
@@ -96,7 +96,7 @@ Notre soumission communautaire officielle signée **0xCyberLiTech** a été vali
 | Vague 9 Prod | Basalt v0.11.0 · Qwen4-35B-A3B-NVFP4 · KV int8 | 270-350 tok/s (PP 19 358) | ~4,5 Go |
 | Vague 9 Officiel | basalt-bench --community (PR #4991) | 595,3 tok/s (struct 823,3) | Mesure à froid |
 
-## <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/icons/wire-plan.svg" width="18" height="18" align="absmiddle" alt="" /> 04 // Configuration Production Durcie (Option D Anonymisee)
+## <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/icons/wire-plan.svg" width="18" height="18" align="absmiddle" alt="" /> 04 // Configuration Production Durcie (Option D Anonymisée)
 <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/glow-section-cyan.svg" width="100%" alt="" />
 
 <!-- CODE-WINDOW-START -->
